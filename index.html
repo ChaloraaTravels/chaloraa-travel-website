@@ -3,149 +3,622 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Chaloraa Travel | Journeys Worth Remembering</title>
+
 <meta name="description" content="Explore the world with Chaloraa Travel. Discover thoughtfully planned group journeys and unforgettable experiences.">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#18332d;background:#fff}
-nav{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0000000b}
-.logo{font-family:Georgia,serif;font-size:27px;font-weight:bold;color:#174b3b;letter-spacing:1px}
-.logo span{display:block;font-family:Arial;font-size:9px;letter-spacing:4px;text-align:center}
-nav a{color:#24443a;text-decoration:none;margin-left:22px;font-size:13px}
-.hero{min-height:590px;background:linear-gradient(90deg,#092d28d9,#092d2860),url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;padding:70px 9%;color:white}
-.hero-content{max-width:650px}
-.eyebrow{letter-spacing:4px;font-size:12px;color:#e4c99b;margin-bottom:22px}
-h1{font-family:Georgia,serif;font-size:clamp(44px,7vw,76px);line-height:1.08;font-weight:normal;margin-bottom:24px}
-.hero p{font-size:17px;line-height:1.8;max-width:500px;margin-bottom:30px}
-.btn{display:inline-block;padding:15px 25px;background:#d6ad75;color:#18332d;text-decoration:none;font-size:13px;font-weight:bold;border-radius:3px}
-.btn:hover{background:#edcc9c}
-section{padding:85px 9%}
-.section-title{text-align:center;font-family:Georgia,serif;font-size:39px;font-weight:normal;margin-bottom:15px}
-.subtitle{text-align:center;color:#75847d;line-height:1.7;margin-bottom:42px}
-.trip{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;background:#f4f6f1;padding:22px;border-radius:8px}
-.trip img{width:100%;height:370px;object-fit:cover;border-radius:5px}
-.trip h3{font-family:Georgia,serif;font-size:34px;font-weight:normal;margin-bottom:15px}
-.trip p{line-height:1.8;color:#65736d;margin:12px 0}
-.tag{display:inline-block;background:#e4eadf;color:#315747;padding:8px 12px;font-size:12px;margin:4px 3px 10px 0;border-radius:3px}
-.route{line-height:2;color:#315747;font-size:14px;margin:15px 0}
-.destinations{background:#f7f8f5}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:white;border-radius:6px;overflow:hidden;box-shadow:0 5px 20px #0000000a}
-.card img{width:100%;height:230px;object-fit:cover}
-.card h3{font-family:Georgia,serif;font-size:23px;font-weight:normal;padding:18px 18px 6px}
-.card p{padding:0 18px 20px;color:#718078;font-size:13px;line-height:1.6}
-.about{text-align:center;max-width:760px;margin:auto}
-.about p{line-height:1.9;color:#68766f;margin-top:18px}
-.contact{background:#173c32;color:white;text-align:center}
-.contact .section-title{color:white}
-.contact p{color:#d4e0d9;line-height:1.8;margin:15px auto 28px}
-footer{padding:28px 8%;background:#102b25;color:#c7d4cc;text-align:center;font-size:12px;line-height:2}
-footer a{color:#e3c18f;text-decoration:none}
-@media(max-width:700px){
- nav{padding:0 5%;height:auto;min-height:70px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
- nav a{margin:8px 10px 0 0;font-size:12px}
- .hero{min-height:520px;padding:60px 7%}
- section{padding:65px 7%}
- .trip{grid-template-columns:1fr}
- .trip img{height:260px}
- .cards{grid-template-columns:1fr}
- .section-title{font-size:32px}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #18332d;
+    background: #fff;
+}
+
+/* NAVIGATION */
+
+nav {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 7%;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 12px #0000000b;
+}
+
+.logo img {
+    height: 65px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #24443a;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #b68a50;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #d6ad75;
+    color: #18332d;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 3px;
+    margin-top: 8px;
+}
+
+.btn:hover {
+    background: #edcc9c;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 590px;
+    background:
+    linear-gradient(90deg, #092d28d9, #092d2860),
+    url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1800&q=85')
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #e4c99b;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(44px, 7vw, 76px);
+    line-height: 1.08;
+    font-weight: normal;
+    margin-bottom: 24px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 85px 9%;
+}
+
+.section-title {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 39px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #75847d;
+    line-height: 1.7;
+    margin-bottom: 42px;
+}
+
+/* UPCOMING TRIP */
+
+.trip {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background: #f4f6f1;
+    padding: 22px;
+    border-radius: 8px;
+}
+
+.trip img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.trip h3 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.trip p {
+    line-height: 1.8;
+    color: #65736d;
+    margin: 12px 0;
+}
+
+.tag {
+    display: inline-block;
+    background: #e4eadf;
+    color: #315747;
+    padding: 8px 12px;
+    font-size: 12px;
+    margin: 4px 3px 10px 0;
+    border-radius: 3px;
+}
+
+.route {
+    line-height: 2;
+    color: #315747;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+/* DESTINATION CARDS */
+
+.destinations {
+    background: #f7f8f5;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #0000000a;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+    padding: 18px 18px 6px;
+}
+
+.card p {
+    padding: 0 18px 20px;
+    color: #718078;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ABOUT */
+
+.about {
+    text-align: center;
+    max-width: 760px;
+    margin: auto;
+}
+
+.about p {
+    line-height: 1.9;
+    color: #68766f;
+    margin-top: 18px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #173c32;
+    color: white;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: white;
+}
+
+.contact p {
+    color: #d4e0d9;
+    line-height: 1.8;
+    margin: 15px auto 28px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 28px 8%;
+    background: #102b25;
+    color: #c7d4cc;
+    text-align: center;
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer a {
+    color: #e3c18f;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 700px) {
+
+    nav {
+        padding: 12px 5%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo img {
+        height: 58px;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 7px 9px;
+        font-size: 12px;
+    }
+
+    nav .btn {
+        margin-top: 5px;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 60px 7%;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    .trip {
+        grid-template-columns: 1fr;
+    }
+
+    .trip img {
+        height: 260px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
 }
 </style>
 </head>
+
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
- <div class="logo">
-   <img src="WhatsApp Image 2026-12-10 at 5.31.23 PM.png" alt="Chaloraa Travel Logo" style="height:55px; width:auto; object-fit:contain;">
-</div>
-   <section id="contact" style="padding:60px 7%; text-align:center;">
- <h2>Connect With Us</h2>
- <p>Let's plan your next adventure together!</p>
-<div style="margin-top:25px;">
-<a href="https://www.instagram.com/travelwithchaloraa/"
-target="_blank"
-style="margin:12px; color:#174b3b;">
-Instagram </a>
-<a href="https://wa.me/919130913000" target="_blank"
-style="margin:12px; color:#174b3b;">
-WhatsApp: +91 9130913000
- </a>
-</div>
-</section>
- </div>
+
+    <div class="logo">
+        <img
+        src="WhatsApp Image 2026-12-10 at 5.31.23 PM.png"
+        alt="Chaloraa Travel Logo">
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#trips">Upcoming Trips</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <a href="#trips" class="btn">Explore Trips</a>
+
 </nav>
 
+<!-- HERO SECTION -->
+
 <header class="hero" id="home">
- <div class="hero-content">
-  <div class="eyebrow">DISCOVER • EXPLORE • EXPERIENCE</div>
-  <h1>The world is waiting. Let's go!</h1>
-  <p>Not just trips. Stories, connections and experiences that stay with you forever. Discover the world with Chaloraa Travel.</p>
-  <a href="#trips" class="btn">EXPLORE OUR TRIPS →</a>
- </div>
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            DISCOVER • EXPLORE • EXPERIENCE
+        </div>
+
+        <h1>
+            The world is waiting. Let's go!
+        </h1>
+
+        <p>
+            Not just trips. Stories, connections and experiences
+            that stay with you forever. Discover the world with
+            Chaloraa Travel.
+        </p>
+
+        <a href="#trips" class="btn">
+            EXPLORE OUR TRIPS →
+        </a>
+
+    </div>
+
 </header>
 
+<!-- UPCOMING TRIPS -->
+
 <section id="trips">
- <h2 class="section-title">Upcoming Journey</h2>
- <p class="subtitle">Your next unforgettable adventure starts here.</p>
- <div class="trip">
-  <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1000&q=85" alt="Vietnam landscape">
-  <div>
-   <span class="tag">INTERNATIONAL GROUP TRIP</span>
-   <h3>Discover Vietnam</h3>
-   <p>Explore vibrant cities, beautiful islands, cultural treasures and breathtaking landscapes on our Vietnam journey.</p>
-   <p><strong>Dates:</strong> 10 – 21 March 2027</p>
-   <p><strong>Duration:</strong> 12 Days</p>
-   <div class="route">
-    Ho Chi Minh City → Mekong Delta → Phu Quoc → Da Nang → Ba Na Hills → Hoi An → Hanoi → Ha Long Bay → Ninh Binh
-   </div>
-   <a class="btn" href="#contact">ENQUIRE & BOOK →</a>
-  </div>
- </div>
+
+    <h2 class="section-title">
+        Upcoming Journey
+    </h2>
+
+    <p class="subtitle">
+        Your next unforgettable adventure starts here.
+    </p>
+
+    <div class="trip">
+
+        <img
+        src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1000&q=85"
+        alt="Vietnam landscape">
+
+        <div>
+
+            <span class="tag">
+                INTERNATIONAL GROUP TRIP
+            </span>
+
+            <h3>Discover Vietnam</h3>
+
+            <p>
+                Explore vibrant cities, beautiful islands,
+                cultural treasures and breathtaking landscapes
+                on our Vietnam journey.
+            </p>
+
+            <p>
+                <strong>Dates:</strong> 10 – 21 March 2027
+            </p>
+
+            <p>
+                <strong>Duration:</strong> 12 Days
+            </p>
+
+            <div class="route">
+                Ho Chi Minh City → Mekong Delta → Phu Quoc →
+                Da Nang → Ba Na Hills → Hoi An → Hanoi →
+                Ha Long Bay → Ninh Binh
+            </div>
+
+            <a class="btn" href="#contact">
+                ENQUIRE & BOOK →
+            </a>
+
+        </div>
+
+    </div>
+
 </section>
 
-<section class="destinations">
- <h2 class="section-title">Explore the World</h2>
- <p class="subtitle">Beautiful places. Extraordinary memories.</p>
- <div class="cards">
-  <div class="card">
-   <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=700&q=80" alt="Vietnam">
-   <h3>Vietnam</h3>
-   <p>Discover vibrant culture, islands and unforgettable landscapes.</p>
-  </div>
-  <div class="card">
-   <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=700&q=80" alt="Mountains">
-   <h3>Mountain Escapes</h3>
-   <p>Find your adventure among breathtaking mountain views.</p>
-  </div>
-  <div class="card">
-   <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Travel landscape">
-   <h3>New Adventures</h3>
-   <p>More destinations and journeys are waiting to be explored.</p>
-  </div>
- </div>
+<!-- DESTINATIONS -->
+
+<section class="destinations" id="destinations">
+
+    <h2 class="section-title">
+        Explore the World
+    </h2>
+
+    <p class="subtitle">
+        Beautiful places. Extraordinary memories.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=700&q=80"
+            alt="Vietnam">
+
+            <h3>Vietnam</h3>
+
+            <p>
+                Discover vibrant culture, islands and
+                unforgettable landscapes.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=700&q=80"
+            alt="Mountain escapes">
+
+            <h3>Mountain Escapes</h3>
+
+            <p>
+                Find your adventure among breathtaking
+                mountain views.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80"
+            alt="Travel landscape">
+
+            <h3>New Adventures</h3>
+
+            <p>
+                More destinations and journeys are waiting
+                to be explored.
+            </p>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- ABOUT US -->
 
 <section id="about">
- <div class="about">
-  <h2 class="section-title">The Story of Chaloraa</h2>
-  <p>At Chaloraa Travel, we believe travelling is about more than reaching a destination. It is about discovering new cultures, meeting new people and collecting memories along the way.</p>
-  <p>Our goal is to create meaningful journeys and bring people together through the joy of exploring the world.</p>
- </div>
+
+    <div class="about">
+
+        <h2 class="section-title">
+            The Story of Chaloraa
+        </h2>
+
+        <p>
+            At Chaloraa Travel, we believe travelling is about
+            more than reaching a destination. It is about
+            discovering new cultures, meeting new people and
+            collecting memories along the way.
+        </p>
+
+        <p>
+            Our goal is to create meaningful journeys and bring
+            people together through the joy of exploring the world.
+        </p>
+
+    </div>
+
 </section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
- <h2 class="section-title">Your Next Journey Starts Here</h2>
- <p>Have a destination in mind? Interested in our upcoming Vietnam trip?<br>Get in touch with our team and let's plan your next adventure.</p>
- <a class="btn" href="https://www.instagram.com/chaloraa.travel/" target="_blank">CONNECT WITH US →</a>
+
+    <h2 class="section-title">
+        Your Next Journey Starts Here
+    </h2>
+
+    <p>
+        Have a destination in mind? Interested in our upcoming
+        Vietnam trip?<br>
+        Get in touch with our team and let's plan your next adventure.
+    </p>
+
+    <div class="contact-buttons">
+
+        <a
+        class="btn"
+        href="https://www.instagram.com/travelwithchaloraa/"
+        target="_blank"
+        rel="noopener noreferrer">
+            FOLLOW US ON INSTAGRAM →
+        </a>
+
+        <a
+        class="btn"
+        href="https://wa.me/919130913000"
+        target="_blank"
+        rel="noopener noreferrer">
+            CHAT WITH US ON WHATSAPP →
+        </a>
+
+    </div>
+
 </section>
 
+<!-- FOOTER -->
+
 <footer>
- <div class="logo" style="color:#e5c18e">CHALORAA</div>
- Journeys worth remembering.<br>
- Follow us: <a href="https://www.instagram.com/chaloraa.travel/">@chaloraa.travel</a><br>
- © 2026 Chaloraa Travel. All rights reserved.
+
+    <div class="logo">
+        <img
+        src="WhatsApp Image 2026-12-10 at 5.31.23 PM.png"
+        alt="Chaloraa Travel Logo"
+        style="height:55px; margin:auto;">
+    </div>
+
+    Journeys worth remembering.<br>
+
+    Follow us:
+    <a
+    href="https://www.instagram.com/travelwithchaloraa/"
+    target="_blank"
+    rel="noopener noreferrer">
+        @travelwithchaloraa
+    </a>
+
+    <br>
+
+    WhatsApp:
+    <a
+    href="https://wa.me/919130913000"
+    target="_blank"
+    rel="noopener noreferrer">
+        +91 91309 13000
+    </a>
+
+    <br>
+
+    © 2026 Chaloraa Travel. All rights reserved.
+
 </footer>
 
 </body>
